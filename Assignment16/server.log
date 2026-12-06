@@ -1,0 +1,11 @@
+
+2026-12-06T10:15:30|AuthService|ERROR|250|Database connection failed
+2026-12-06T10:20:15|PaymentService|INFO|180|Payment completed
+2026-12-06T11:05:10|AuthService|ERROR|300|Invalid user token
+2026-12-06T11:30:45|OrderService|WARN|400|Slow order processing
+2026-12-06T12:10:20|PaymentService|ERROR|500|Payment gateway timeout
+INVALID LOG ENTRY
+2026-12-06T12:45:00|OrderService|INFO|150|Order created
+2026-12-06T13:00:00|AuthService|ERROR|abc|Invalid response time
+2026-12-06T14:00:00|AuthService|ERROR|220|Database connection failed
+2026-12-06T14:15:00|PaymentService|ERROR|350|Payment gateway timeout
